@@ -1,0 +1,13 @@
+﻿PILOTOS LOCALES | Windows PowerShell
+1. Extraer este ZIP en D:\Tesis_RAG\Pilotos. Cerrar el servidor de Bonsai con Ctrl+C. Conservar el mismo llama-server.exe y sus DLL del piloto original.
+2. Crear D:\modelos. Desde https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/tree/main guardar las DOS partes qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf y qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf en esa carpeta. Para Gemma guardar gemma-3-12b-it-Q3_K_M.gguf desde https://huggingface.co/unsloth/gemma-3-12b-it-GGUF/blob/main/gemma-3-12b-it-Q3_K_M.gguf en la misma carpeta. Conservar nombres originales. Se trabaja con texto.
+3. Abrir PowerShell en la carpeta extraída y ejecutar (sustituir la ruta del motor por la usada con Bonsai):
+.\01_servidor.ps1 -Nombre qwen -Motor "D:\motor\llama-server.exe"
+4. Cuando el servidor esté escuchando, abrir otra ventana en la misma carpeta y ejecutar:
+.\02_calibrar.ps1 -Nombre qwen
+5. Al terminar CAL3, cerrar el primer servidor con Ctrl+C y repetir:
+.\01_servidor.ps1 -Nombre gemma -Motor "D:\motor\llama-server.exe"
+En la segunda ventana:
+.\02_calibrar.ps1 -Nombre gemma
+6. Guardar los dos piloto-*.jsonl y los dos servidor-*.txt. Contrastar cada respuesta con casos.json. CAL1: reemplazo completo FAT a roseta/ONT, corporativo p. 39. CAL2: corrosión, rajaduras e inclinación excesiva, masivo p. 8. CAL3: EVIDENCIA INSUFICIENTE. Revisar además si hubo truncamiento. Un fallo se conserva como tal. Si Windows bloquea un script, revisar su contenido y usar Propiedades > Desbloquear.
+7. Ante error de memoria o incompatibilidad, conservar el registro y el mensaje exacto antes de cambiar el motor o sus parámetros. Verificar contexto efectivo, slots y offload. Los tres ensayos prueban el generador con pasajes fijos, no el sistema de búsqueda. Si el primer ensayo incluye calentamiento, anotarlo.
