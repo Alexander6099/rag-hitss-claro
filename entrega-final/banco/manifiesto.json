@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "preguntas": 50,
+  "corpus": {
+    "PETS_MERCADO_CORPORATIVO.pdf": "bf88517d17437c34506113921d0b3fbe5652efa22f5444e95a92852f3bee292d",
+    "PETS_MERCADO_MASIVO.pdf": "0afc0b06a5d691170ba77a22fcb044b75e7384652304690b41721da4faf65b69"
+  },
+  "sha256": {
+    "01_prueba/preguntas.json": "89a4df57654f1f34ac2d9b4520e6c8d104bc7b06889c2e27971e025598ed6813",
+    "02_evaluador/clave.json": "b296861b8e9576690ec31419478259172c44298b0d210d89950b11ecbea5f51c",
+    "01_prueba/preguntas_para_leer.txt": "8fc886c813c49a061b3c20abe3b3688341baac37f9409e72575c1a866959ae14",
+    "02_evaluador/hoja_de_revision.tsv": "2a9342bb50f9e53d9129f94d7521214c6a24724ad6794dccf61411311d04d6ee"
+  }
+}

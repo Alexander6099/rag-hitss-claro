@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Q01",
+    "pregunta": "Servicio fijo masivo. La cuadrilla propone usar pretales en vez de escalera. ¿Qué medio prioriza Claro y qué pide registrar si se usan pretales?"
+  },
+  {
+    "id": "Q02",
+    "pregunta": "Servicio fijo masivo. Al terminar una acometida aérea en el predio, ¿qué elemento se usa para anclar y qué radio mínimo se respeta?"
+  },
+  {
+    "id": "Q03",
+    "pregunta": "Servicio corporativo. Antes del mantenimiento, ¿qué fotografías sirven para comparar el estado del equipo al finalizar?"
+  },
+  {
+    "id": "Q04",
+    "pregunta": "Servicio corporativo. Antes de excavar, ¿qué tres servicios existentes menciona la lista de verificación del sitio?"
+  },
+  {
+    "id": "Q05",
+    "pregunta": "Servicio fijo masivo. Si la ropa o las herramientas están húmedas, ¿qué restricción aplica al trabajar cerca de redes o acometidas eléctricas?"
+  },
+  {
+    "id": "Q06",
+    "pregunta": "Servicio fijo masivo. En la inspección de la escalera extensible, ¿qué se comprueba en las zapatas y en los trinquetes?"
+  },
+  {
+    "id": "Q07",
+    "pregunta": "Servicio fijo masivo. ¿Cuántos módulos SFP de reserva hay hoy en el almacén que atenderá este pedido?"
+  },
+  {
+    "id": "Q08",
+    "pregunta": "Servicio corporativo. El equipo ya quedó instalado en un POP. ¿A qué área corresponde validar el servicio y su documentación?"
+  },
+  {
+    "id": "Q09",
+    "pregunta": "Servicio corporativo. El personal de mantenimiento de equipos de planta interna encontró una anomalía importante. ¿A qué área debe reportarla?"
+  },
+  {
+    "id": "Q10",
+    "pregunta": "Servicio corporativo. En mantenimiento preventivo se sospecha un problema con la alimentación del rack. ¿Dónde se mide el voltaje, con qué instrumento y a quién se avisa si es anómalo?"
+  },
+  {
+    "id": "Q11",
+    "pregunta": "Servicio fijo masivo. ¿Cuál es el número telefónico interno vigente del supervisor de turno de la mesa de ayuda de HITSS Perú?"
+  },
+  {
+    "id": "Q12",
+    "pregunta": "Servicio corporativo. ¿Qué identificador del sistema de tickets asignó la mesa de ayuda a la avería de mi cliente esta mañana?"
+  },
+  {
+    "id": "Q13",
+    "pregunta": "Servicio corporativo. ¿Por qué se sellan los extremos del cable y qué materiales menciona el apartado de acabado?"
+  },
+  {
+    "id": "Q14",
+    "pregunta": "Servicio corporativo. Habrá señalización durante la noche en una obra civil. ¿Qué características indica el procedimiento para que sea visible?"
+  },
+  {
+    "id": "Q15",
+    "pregunta": "Servicio fijo masivo. Para decidir si una escalera puede entrar en servicio, ¿qué material se exige y qué debe comprobarse en sus zapatas?"
+  },
+  {
+    "id": "Q16",
+    "pregunta": "Servicio fijo masivo. ¿En qué fecha exacta recibió capacitación sobre el PETS el trabajador asignado a mi orden?"
+  },
+  {
+    "id": "Q17",
+    "pregunta": "Servicio corporativo. Un integrante de la cuadrilla encuentra desgaste en su EPP. ¿Cuándo se inspecciona y qué corresponde hacer con el elemento deteriorado?"
+  },
+  {
+    "id": "Q18",
+    "pregunta": "Servicio fijo masivo. Hay un panal en el poste donde se pensaba subir con pretales. ¿Qué indica el procedimiento ante ese riesgo?"
+  },
+  {
+    "id": "Q19",
+    "pregunta": "Servicio fijo masivo. ¿Cómo comprueba la cuadrilla que los instrumentos para identificar agentes físicos o químicos están habilitados para la medición?"
+  },
+  {
+    "id": "Q20",
+    "pregunta": "Servicio corporativo. El cliente sigue usando el servicio. ¿Con quién debe acordarse el horario de configuración y qué se busca evitar?"
+  },
+  {
+    "id": "Q21",
+    "pregunta": "Servicio fijo masivo. La ficha del equipo exige corregir el reloj si está desajustado. ¿Cuántos segundos de desfase tiene ahora el equipo de este cliente?"
+  },
+  {
+    "id": "Q22",
+    "pregunta": "Servicio fijo masivo. Para delimitar el área donde está la red subterránea, ¿qué forma, longitud por lado y materiales indica el PETS?"
+  },
+  {
+    "id": "Q23",
+    "pregunta": "Servicio corporativo. En el interior del edificio no hay bandejas para llegar al cuarto de comunicaciones. ¿Qué alternativas de protección del cable se indican?"
+  },
+  {
+    "id": "Q24",
+    "pregunta": "Servicio corporativo. En el cierre del tendido, ¿qué tres elementos deben quedar fotografiados?"
+  },
+  {
+    "id": "Q25",
+    "pregunta": "Servicio corporativo. ¿Qué modelo comercial y número de inventario tiene la escalera reservada para mi cuadrilla mañana?"
+  },
+  {
+    "id": "Q26",
+    "pregunta": "Servicio fijo masivo. Necesito comprobar si el voltaje observado ayer fue anómalo. ¿Qué lectura exacta dejó el técnico en la PDU de mi cliente?"
+  },
+  {
+    "id": "Q27",
+    "pregunta": "Servicio fijo masivo. Antes de intervenir un cable, ¿qué debe comprobarse y qué instrumento menciona el documento?"
+  },
+  {
+    "id": "Q28",
+    "pregunta": "Servicio corporativo. Necesito identificar el cable en cada cámara para el siguiente mantenimiento. ¿Qué cuatro datos se consignan en su etiqueta?"
+  },
+  {
+    "id": "Q29",
+    "pregunta": "Servicio corporativo. La cuadrilla llevará una cámara y la laptop de configuración. ¿Qué formatos de registro aparecen en esa misma lista?"
+  },
+  {
+    "id": "Q30",
+    "pregunta": "Servicio corporativo. Terminó el tendido subterráneo. ¿Qué prueba permite comprobar la calidad del cable y qué dos defectos busca?"
+  },
+  {
+    "id": "Q31",
+    "pregunta": "Servicio fijo masivo. Al revisar la visibilidad de la portaescalera, ¿en qué partes debe llevar cinta reflectiva?"
+  },
+  {
+    "id": "Q32",
+    "pregunta": "Servicio corporativo. Si el diámetro exterior del cable es 8 mm, ¿qué radio mínimo corresponde al enrollarlo y cómo lo calculas?"
+  },
+  {
+    "id": "Q33",
+    "pregunta": "Servicio corporativo. La etiqueta del cable de mi orden está ilegible. ¿Cuántas fibras tiene ese cable en particular?"
+  },
+  {
+    "id": "Q34",
+    "pregunta": "Servicio fijo masivo. Para delimitar un espacio libre con portaescalera, ¿qué cantidades de conos y barras da el ejemplo y qué condiciones permiten variar esa disposición?"
+  },
+  {
+    "id": "Q35",
+    "pregunta": "Servicio fijo masivo. Después del descenso con pretales, ¿qué daños busca la inspección y a quién se comunica un hallazgo?"
+  },
+  {
+    "id": "Q36",
+    "pregunta": "Servicio fijo masivo. Para verificar el inventario de protección colectiva, ¿qué altura y bandas debe tener el cono y cuál es la extensión mínima de la barra?"
+  },
+  {
+    "id": "Q37",
+    "pregunta": "Servicio fijo masivo. ¿Por qué se desaconseja pintar la escalera y retirar las pegatinas de identificación?"
+  },
+  {
+    "id": "Q38",
+    "pregunta": "Servicio corporativo. ¿Qué acción conserva la configuración pendiente si el equipo se reinicia durante el mantenimiento?"
+  },
+  {
+    "id": "Q39",
+    "pregunta": "Servicio fijo masivo. Para transportar la escalera hacia el punto de trabajo, ¿cuántas personas la cargan y cómo se ubican entre sí?"
+  },
+  {
+    "id": "Q40",
+    "pregunta": "Servicio fijo masivo. Antes de colocar la escalera telescópica sobre la portaescalera, ¿qué debe colocarse en las llantas de esta última?"
+  },
+  {
+    "id": "Q41",
+    "pregunta": "Servicio corporativo. ¿Cuántos minutos tardó en promedio la mesa de ayuda de HITSS en verificar un procedimiento durante octubre de 2026?"
+  },
+  {
+    "id": "Q42",
+    "pregunta": "Servicio corporativo. Al ingresar al gabinete, ¿cuánta fibra se deja de reserva y qué radio mínimo debe respetarse al enrollarla?"
+  },
+  {
+    "id": "Q43",
+    "pregunta": "Servicio corporativo. Después de reinstalar un equipo, ¿qué dos medios de observación del arranque indica el procedimiento?"
+  },
+  {
+    "id": "Q44",
+    "pregunta": "Servicio fijo masivo. Según el procedimiento, menciona dos formas de trasladar herramientas al ascender sin llevarlas en las manos."
+  },
+  {
+    "id": "Q45",
+    "pregunta": "Servicio corporativo. ¿Cuál es el porcentaje de averías GPON que resolvió a distancia el NOC en Lima el mes pasado?"
+  },
+  {
+    "id": "Q46",
+    "pregunta": "Servicio corporativo. Para la configuración remota, ¿qué conexiones admite el procedimiento y cómo debe quedar la sesión al terminar?"
+  },
+  {
+    "id": "Q47",
+    "pregunta": "Servicio fijo masivo. El techo del domicilio es inestable y no hay acceso alternativo. ¿Qué procedimiento corresponde activar?"
+  },
+  {
+    "id": "Q48",
+    "pregunta": "Servicio fijo masivo. En el ingreso de cables a la red subterránea, ¿cómo se delimita esa zona específica y con cuántos elementos?"
+  },
+  {
+    "id": "Q49",
+    "pregunta": "Servicio fijo masivo. ¿Qué clase de casco y qué accesorio de sujeción figuran en la lista de EPP de instalación y mantenimiento?"
+  },
+  {
+    "id": "Q50",
+    "pregunta": "Servicio corporativo. Los registros de eventos tienen marcas de tiempo desalineadas. ¿Qué ajuste del equipo indica el mantenimiento preventivo y por qué?"
+  }
+]

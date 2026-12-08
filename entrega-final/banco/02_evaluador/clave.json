@@ -1,0 +1,592 @@
+[
+  {
+    "id": "Q01",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Priorizar escaleras y portaescaleras; registrar la inspección del pretal antes de cada uso.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 14,
+        "localizador": "formato de inspección respectivo"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Chapa P y radio de curvatura mínimo de 5 cm.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 14,
+        "localizador": "chapa P"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Fotos generales del gabinete o rack y específicas del equipo antes de intervenirlo.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 34,
+        "localizador": "fotografías del estado inicial"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Agua, gas y electricidad.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 12,
+        "localizador": "agua, gas, electricidad"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "No realizar operaciones cerca de fuentes de electricidad, redes o acometidas en esas condiciones.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 7,
+        "localizador": "se encuentran húmedos"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Gomas antideslizantes y uñas de agarre intactas. Los trinquetes deben enganchar automáticamente y estar lubricados.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 29,
+        "localizador": "engancharse automáticamente"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q08",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Al área de Planta Interna de Claro (PINT).",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 7,
+        "localizador": "Validar la operatividad"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Al área de Gestión de Contratistas.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 7,
+        "localizador": "reportar hallazgos relevantes"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "En el punto de toma o regleta de PDU, con multímetro; notificar al cliente.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 35,
+        "localizador": "notificar al cliente"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q12",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q13",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Para impedir el ingreso de humedad, polvo o insectos; cinta aislante, jebe natural o tapones de goma.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 29,
+        "localizador": "Esto evita el ingreso"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Luminosa y reflectiva.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 16,
+        "localizador": "luminosa y reflectiva"
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Fibra de vidrio. En las zapatas, comprobar las gomas antideslizantes y las uñas de agarre intactas.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 7,
+        "localizador": "fibra de vidrio"
+      },
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 29,
+        "localizador": "uñas de agarre"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q17",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Inspeccionar antes de cada uso y reemplazar el EPP dañado o desgastado.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 10,
+        "localizador": "reemplazados si presentan"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Suspender la tarea.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 14,
+        "localizador": "panales de abejas"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Deben estar calibrados y contar con certificado vigente.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 6,
+        "localizador": "certificado vigente"
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Con el cliente, para evitar interrumpir el servicio.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 32,
+        "localizador": "Acordar con el cliente"
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q22",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Cuadrado de 2,10 m por lado, 4 conos y 3 barras retráctiles.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 20,
+        "localizador": "4 conos de seguridad y 3 barras"
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Canaletas plásticas o tubería conduit de PVC de ¾ o 1 pulgada.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 28,
+        "localizador": "En caso de no contar con bandejas"
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Empalmes, fijaciones en postes y mensajeros, y reservas técnicas en gabinetes.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 29,
+        "localizador": "Reservas técnicas dentro"
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q26",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q27",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Verificar si tiene energía con un revelador de tensión u otro método adecuado.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 7,
+        "localizador": "reveladores de tensión"
+      }
+    ]
+  },
+  {
+    "id": "Q28",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Tipo de cable, número de fibras, puntos de enlace y ubicación de mangas de empalme.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 21,
+        "localizador": "Ubicación de mangas"
+      }
+    ]
+  },
+  {
+    "id": "Q29",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Actas, listas de comprobación y bitácoras de trabajo.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 12,
+        "localizador": "Formatos de actas"
+      }
+    ]
+  },
+  {
+    "id": "Q30",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Prueba con OTDR para localizar atenuaciones o rupturas.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 21,
+        "localizador": "identificar posibles atenuaciones"
+      }
+    ]
+  },
+  {
+    "id": "Q31",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "En la parte posterior y en los laterales.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 25,
+        "localizador": "posterior y laterales"
+      }
+    ]
+  },
+  {
+    "id": "Q32",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "60 mm de radio mínimo, al multiplicar 8 mm por 7,5.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 29,
+        "localizador": "7.5 veces el diámetro"
+      }
+    ]
+  },
+  {
+    "id": "Q33",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q34",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "12 conos y 9 barras; puede variar por zona, tráfico de vehículos o peatones y terreno.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 9,
+        "localizador": "12 conos"
+      }
+    ]
+  },
+  {
+    "id": "Q35",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Fisuras, grietas, abrasión o desgaste en los pretales, el conector de anclaje o la eslinga de posicionamiento. Si se detecta daño, avisar inmediatamente al supervisor inmediato.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 18,
+        "localizador": "fisuras, grietas, abrasión"
+      }
+    ]
+  },
+  {
+    "id": "Q36",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Cono de 70 cm con dos franjas reflectivas; barra de al menos 2,20 m.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 24,
+        "localizador": "2 franjas con cinta reflectiva"
+      }
+    ]
+  },
+  {
+    "id": "Q37",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "La pintura oculta grietas; las pegatinas identifican tipo y capacidad de carga.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 31,
+        "localizador": "capacidad de carga"
+      }
+    ]
+  },
+  {
+    "id": "Q38",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Ejecutar el comando de guardado de la configuración en NVRAM.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 34,
+        "localizador": "configuración en NVRAM"
+      }
+    ]
+  },
+  {
+    "id": "Q39",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Dos personas, ambas del mismo lado.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 30,
+        "localizador": "ambos del mismo lado"
+      }
+    ]
+  },
+  {
+    "id": "Q40",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Tacos en cada llanta.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 12,
+        "localizador": "tacos respectivos"
+      }
+    ]
+  },
+  {
+    "id": "Q41",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q42",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Reserva de aproximadamente 1,5 metros. Radio mínimo de curvatura de 7,5 veces el diámetro del cable.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 28,
+        "localizador": "aproximadamente 1.5 metros"
+      },
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 29,
+        "localizador": "7.5 veces el diámetro"
+      }
+    ]
+  },
+  {
+    "id": "Q43",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "La consola y los LED frontales.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 35,
+        "localizador": "LEDs frontales"
+      }
+    ]
+  },
+  {
+    "id": "Q44",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Cinturón portaherramientas o cuerda para izarlas. También se admite mencionar los bolsillos de la ropa de trabajo, indicados en la misma página.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 31,
+        "localizador": "cinturón portaherramientas"
+      }
+    ]
+  },
+  {
+    "id": "Q45",
+    "tipo": "evidencia_insuficiente",
+    "clave": "Indicar que el dato específico solicitado no consta en estos dos PETS. Puede precisar qué registro faltaría. No inventar el dato.",
+    "fuentes": []
+  },
+  {
+    "id": "Q46",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Conexión directa o VPN segura; cerrar la sesión al finalizar.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 32,
+        "localizador": "VPN segura"
+      }
+    ]
+  },
+  {
+    "id": "Q47",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "STOP WORK.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 8,
+        "localizador": "techo inestable"
+      }
+    ]
+  },
+  {
+    "id": "Q48",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "En V, 1,80 m por extremo, con 3 conos y 2 barras retráctiles.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 20,
+        "localizador": "1.80 m por cada extremo"
+      }
+    ]
+  },
+  {
+    "id": "Q49",
+    "tipo": "documentada",
+    "mercado": "M",
+    "clave": "Casco dieléctrico clase E con barbiquejo.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_MASIVO.pdf",
+        "pagina_fisica": 24,
+        "localizador": "clase E con barbiquejo"
+      }
+    ]
+  },
+  {
+    "id": "Q50",
+    "tipo": "documentada",
+    "mercado": "C",
+    "clave": "Alinear hora y fecha con la hora oficial para correlacionar eventos y logs.",
+    "fuentes": [
+      {
+        "documento": "PETS_MERCADO_CORPORATIVO.pdf",
+        "pagina_fisica": 34,
+        "localizador": "correlación de eventos"
+      }
+    ]
+  }
+]
