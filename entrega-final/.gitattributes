@@ -1,0 +1,3 @@
+motor/recorrido.py -text
+motor/indice.json -text
+banco/01_prueba/preguntas.json -text

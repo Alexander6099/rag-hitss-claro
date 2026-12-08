@@ -4,6 +4,7 @@ from urllib.parse import parse_qs, urlsplit, quote, unquote
 from datetime import datetime, timezone
 from pathlib import Path
 import json
+import re
 import time
 import uuid
 import motor_web as motor
@@ -11,9 +12,25 @@ import motor_web as motor
 ROOT = Path(__file__).resolve().parent
 ORIGIN = 'http://127.0.0.1:8090'
 PDFS = {p.name:p for p in (ROOT/'corpus').glob('*.pdf')}
-FORM = '''<h1>Consulta documental</h1><p>Gemma 3 12B Instruct · Recuperación híbrida</p>
-<form method="post" action="/consulta"><label for="q">Pregunta sobre los procedimientos</label>
-<textarea id="q" name="q" rows="3" maxlength="2000" required></textarea><button>Consultar</button></form>'''
+TEMPLATE = (ROOT/'consulta.html').read_text(encoding='utf-8')
+
+def resultado(row):
+    answer = row['respuesta']
+    sources = {}
+    for hit in row['recuperacion'][-1]['pasajes']:
+        name, page = hit['documento'], int(hit['pagina'])
+        if name in PDFS:
+            sources[(name, page)] = f'/corpus/{quote(name)}#page={page}'
+    cited, others = [], []
+    for (name, page), href in sources.items():
+        pattern = re.escape(Path(name).stem) + r'(?:\.pdf)?[\s,;:()\-]*(?:página|pág\.?|p\.)\s*' + str(page) + r'\b'
+        if re.search(pattern, answer, re.I):
+            cited.append(f'<p><a class="primary" target="_blank" rel="noopener" href="{href}">Abrir fuente citada · pág. {page}</a> {escape(name)}</p>')
+        else:
+            others.append(f'<li><a target="_blank" rel="noopener" href="{href}">{escape(name)}, página {page}</a></li>')
+    details = '<details><summary>Otras páginas recuperadas</summary><ul>'+''.join(others)+'</ul></details>' if others else ''
+    return ('<section class="card result" id="respuesta"><h2>Respuesta documental</h2><article>'+escape(answer)+'</article>'+
+            ''.join(cited)+details+f'<p class="meta">{row["segundos"]} s · Traza {escape(row["id"])}</p></section>')
 
 class Consulta(BaseHTTPRequestHandler):
     def enviar(self, code, payload, mime):
@@ -23,11 +40,10 @@ class Consulta(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
-    def pagina(self, content, code=200):
-        html = '''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>Consulta documental</title><style>body{max-width:48rem;margin:2rem auto;padding:0 1rem;font:17px/1.5 system-ui;color:#19354b}
-        textarea{display:block;width:100%;font:inherit}button{margin:.7rem 0;padding:.5rem 1rem}article{white-space:pre-wrap}
-        a{color:#175381}</style><main>''' + FORM +content+'</main></html>'
+    def pagina(self, content, code=200, question=''):
+        docs = ''.join(f'<p><a href="/corpus/{quote(n)}" target="_blank" rel="noopener">{escape(Path(n).stem.replace("_"," "))}</a></p>' for n in sorted(PDFS))
+        values = {'DOCUMENTS':docs,'QUESTION':escape(question),'CONTENT':content}
+        html = re.sub('DOCUMENTS|QUESTION|CONTENT', lambda match: values[match.group()], TEMPLATE)
         self.enviar(code,html.encode(), 'text/html; charset=utf-8')
 
     def do_GET(self):
@@ -67,14 +83,7 @@ class Consulta(BaseHTTPRequestHandler):
             stream.write(json.dumps(row,ensure_ascii=False)+'\n')
         if row['estado']=='error':
             return self.pagina('<h2>Error de ejecución</h2><p>'+escape(row['error'])+'</p>',502)
-        links=[]
-        for hit in row['recuperacion'][-1]['pasajes']:
-            name,page=hit['documento'],int(hit['pagina'])
-            if name in PDFS:
-                link=f'<li><a target="_blank" rel="noopener" href="/corpus/{quote(name)}#page={page}">{escape(name)}, página {page}</a></li>'
-                if link not in links: links.append(link)
-        self.pagina('<h2>'+escape(q)+'</h2><article>'+escape(row['respuesta'])+'</article><h3>Páginas recuperadas</h3><ul>'+
-                    ''.join(links)+'</ul><p>Traza '+row['id']+' · '+str(row['segundos'])+' s</p>')
+        self.pagina(resultado(row), question=q)
 
 if __name__=='__main__':
     motor.preparar()
