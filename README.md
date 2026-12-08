@@ -1,6 +1,6 @@
 # Asistente técnico documental · Gemma B
 
-Consulta dos procedimientos públicos de Claro con Gemma 3 12B Instruct, revisa la página citada y conserva una traza de cada ejecución. El motor combina LSA, BM25 y fusión RRF. El formulario trabaja con el corpus preindexado incluido.
+Consulta dos procedimientos públicos de Claro con Gemma 3 12B Instruct, revisa la página citada y conserva una traza de cada ejecución. El motor combina LSA, BM25 y fusión RRF. El formulario inicia con dos PDF preindexados y permite incorporar otros documentos con texto.
 
 ## Ejecutar en Windows
 
@@ -21,6 +21,10 @@ py -3 .\motor\web_gemma.py
 5. Abre **http://127.0.0.1:8090**. Pregunta **¿Qué tramo se sustituye si se corta el cable DROP?** y abre la fuente citada. El registro queda en `motor/resultados_web/cus01.jsonl`. Para cerrar, pulsa Ctrl+C en ambas ventanas.
 
 Si aparece «alias solicitado», cierra el servidor de otro modelo y repite el paso 3. Si la conexión es rechazada, revisa que el primer servidor haya terminado de cargar. Si aparece «Archivo modificado», vuelve a extraer el ZIP de GitHub: el motor comprueba las huellas de los datos y del evaluador.
+
+## Agregar un PDF (CUS02)
+
+En el mismo Python que ejecuta la interfaz, instala una vez el lector: `py -3 -m pip install pypdf==6.21.4`. En **Documentos del corpus → Agregar documento**, selecciona un PDF con texto de hasta 20 MiB y pulsa **Agregar PDF**. La pantalla confirma las páginas y los fragmentos incorporados. Formula una pregunta específica del archivo y abre la cita para contrastarla. El índice interactivo utiliza la proyección LSA original y actualiza las estadísticas BM25 con los nuevos fragmentos. Los archivos incorporados se conservan en `motor/documentos_locales` y se restauran al iniciar. La evaluación original sigue usando el corpus fijo.
 
 ## Evidencia y evolución
 

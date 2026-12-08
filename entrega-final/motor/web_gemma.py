@@ -3,6 +3,9 @@ from html import escape
 from urllib.parse import parse_qs, urlsplit, quote, unquote
 from datetime import datetime, timezone
 from pathlib import Path
+from email.parser import BytesParser
+from email.policy import default
+import ingesta
 import json
 import re
 import time
@@ -54,11 +57,36 @@ class Consulta(BaseHTTPRequestHandler):
             return self.enviar(200,PDFS[path[8:]].read_bytes(),'application/pdf')
         self.send_error(404)
 
+    def cargar_pdf(self):
+        try:
+            size = int(self.headers.get('Content-Length', '0'))
+            if not 0 < size <= 21*1024*1024:
+                return self.pagina('<p role="alert">Selecciona un PDF de hasta 20 MiB.</p>',413)
+            tipo = self.headers.get('Content-Type','')
+            if not tipo.startswith('multipart/form-data;'):
+                return self.send_error(415)
+            mensaje = BytesParser(policy=default).parsebytes(
+                ('Content-Type: '+tipo+'\r\n\r\n').encode()+self.rfile.read(size))
+            archivos = [p for p in mensaje.iter_parts() if p.get_param('name',header='content-disposition')=='pdf']
+            if len(archivos)!=1 or not archivos[0].get_filename():
+                raise ValueError("Selecciona un documento.")
+            archivo = archivos[0]
+            payload = archivo.get_payload(decode=True)
+            if len(payload)>20*1024*1024:
+                return self.pagina('<p role="alert">El PDF supera 20 MiB.</p>',413)
+            nombre = archivo.get_filename()
+            paginas, partes = ingesta.incorporar(ROOT/'documentos_locales',PDFS,nombre,payload)
+        except ValueError as exc:
+            return self.pagina('<div class="card" role="alert">'+escape(str(exc))+'</div>',400)
+        self.pagina(f'<section class="card" role="status"><h2>Documento agregado</h2><p>{escape(nombre)} · {paginas} páginas · {partes} fragmentos. Ya puedes consultarlo.</p></section>')
+
     def do_POST(self):
-        if self.path!='/consulta':
+        if self.path not in ('/consulta','/documentos'):
             return self.send_error(404)
         if self.headers.get('Host')!='127.0.0.1:8090' or self.headers.get('Origin',ORIGIN)!=ORIGIN:
             return self.send_error(403)
+        if self.path=='/documentos':
+            return self.cargar_pdf()
         try:
             size=int(self.headers.get('Content-Length','0'))
             if not 0<size<=25000:
@@ -87,5 +115,6 @@ class Consulta(BaseHTTPRequestHandler):
 
 if __name__=='__main__':
     motor.preparar()
+    ingesta.restaurar(ROOT/"documentos_locales", PDFS)
     print('Abrir '+ORIGIN+' en el navegador. Para salir, Ctrl+C.',flush=True)
     HTTPServer(('127.0.0.1',8090),Consulta).serve_forever()
