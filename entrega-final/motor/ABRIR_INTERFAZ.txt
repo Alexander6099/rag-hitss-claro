@@ -1,0 +1,5 @@
+﻿1. Descomprime todo este ZIP en una carpeta.
+2. Inicia Gemma con el mismo servidor y alias gemma del piloto, en 127.0.0.1:8089.
+3. Abre PowerShell en la carpeta extraída y ejecuta: py -3 web_gemma.py
+4. Abre http://127.0.0.1:8090 y escribe: ¿Qué tramo se sustituye si se corta el cable DROP?
+5. Abre la página que cita la respuesta y contrasta el texto con el PDF. Conserva una captura de la respuesta y otra de la página. Comparte resultados_web/cus01.jsonl y ambas capturas. Si falla, conserva el error.

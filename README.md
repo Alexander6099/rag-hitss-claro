@@ -1,3 +1,9 @@
+## Entrega final con Gemma B local
+
+Consulta la [guía de la interfaz](entrega-final/motor/ABRIR_INTERFAZ.txt), el [banco de 50 preguntas](entrega-final/banco) y las [trazas fechadas](entrega-final/resultados). La evaluación comparativa se ejecutó en consola. La aceptación final con Gemma en navegador queda pendiente.
+
+## Prototipo inicial
+
 # Sistema web de asistencia inteligente basado en RAG — prototipo académico
 
 API web para consultar documentos PDF autorizados mediante recuperación densa con pgvector, recuperación léxica de PostgreSQL y fusión Reciprocal Rank Fusion. Se puede activar un Cross-Encoder mediante `RERANKER_MODEL`. Las respuestas generadas usan el contexto recuperado y muestran metadatos de las fuentes; el sistema se abstiene cuando la señal densa está por debajo del umbral configurado.
